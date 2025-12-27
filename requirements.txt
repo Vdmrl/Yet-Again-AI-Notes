@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+langchain
+langchain-openai
+langgraph
+python-dotenv
+telebot
